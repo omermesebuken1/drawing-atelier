@@ -1,0 +1,28 @@
+# Dış Kaynak Kataloğu
+
+Bu katalog yalnız derslere gerçekten eşlenen görsel öğretim kaynaklarını içerir. Bağlantılar v1 hazırlığında erişilebilirlik, başlık ve sağlayıcı açısından doğrulanmıştır.
+
+| Kaynak | Bağlantı | Alınan ilke/gösterim | Eşleme |
+|---|---|---|---|
+| Proko — Stan Prokopenko | [The Basic Elements — Shape, Value, Color, Edge](https://www.proko.com/course-lesson/the-basic-elements-shape-value-color-edge/) | Kenarın iki şekil arasındaki geçiş olduğunu görsel örneklerle destekler. | Kenarlar ve Kontur / lesson-01 |
+| RISD Museum | [Blind Contour Drawing](https://digitalcommons.risd.edu/risdmuseum_films_draw/10/) | Gözün kenarı izlemesi ile kalemin sayfada ona eşlik etmesini doğrudan gösterir. | Kenarlar ve Kontur / lesson-02 |
+| John Muir Laws | [Essential Drawing Techniques — Contour Drawing](https://johnmuirlaws.com/fundamental-drawing-techniques-video-workshop/) | Saf ve değiştirilmiş kontur arasındaki bakış farkını gösterir. | Kenarlar ve Kontur / lesson-03 |
+| Proko — Stan Prokopenko | [How to Hold and Control Your Pencil](https://www.proko.com/course-lesson/how-to-hold-and-control-your-pencil) | Tutuş, hareket kaynağı ve kalem açısının çizgi karakterini nasıl değiştirdiğini gösterir. | Kenarlar ve Kontur / lesson-04 |
+| RISD Museum | [Negative Drawing](https://digitalcommons.risd.edu/risdmuseum_films_draw/3/) | Nesneyi çizmek yerine çevresindeki alanı doldurarak siluetin ortaya çıkmasını gösterir. | Şekil, Negatif Alan ve Yerleşim / lesson-01 |
+| Princeton University Art Museum — Barbara DiLorenzo | [Art Making: Drawing Negative Space and Abstract Shapes](https://artmuseum.princeton.edu/art/stories-perspectives/video/art-making-drawing-negative-space-and-abstract-shapes) | Vazo ve bitki çevresindeki aralıkları soyut şekiller olarak incelemeyi gösterir. | Şekil, Negatif Alan ve Yerleşim / lesson-04 |
+| Proko — Stan Prokopenko | [How to Draw Accurate Proportions](https://www.proko.com/course-lesson/how-to-draw-accurate-proportions) | Eyeballing, birim, açı, plumb line ve büyükten küçüğe ilişki kurmayı birlikte gösterir. | Oran, Açı ve İlişkiler / lesson-01 |
+| Proko — Stan Prokopenko | [The Basics of Measuring & Proportion](https://www.proko.com/course-lesson/the-basics-of-measuring-and-proportion) | Kalemle ölçümün temel tutuş ve karşılaştırma mantığını figür örneğinde gösterir. | Oran, Açı ve İlişkiler / lesson-03 |
+| Proko — Stan Prokopenko | [Structure Basics — Making Things Look 3D](https://www.proko.com/course-lesson/structure-basics-making-things-look-3d/) | Şekli hacme çevirirken düzlem, eksen ve çapraz kontur kullanımını gösterir. | Form, Hacim ve Derinlik / lesson-01 |
+| Proko — Stan Prokopenko | [How to Draw Cylinders and Ellipses](https://www.proko.com/course-lesson/how-to-draw-cylinders-and-ellipses) | Elipslerin silindir eksenine göre nasıl hizalandığını ve iki ucun ilişkisini gösterir. | Form, Hacim ve Derinlik / lesson-02 |
+| Proko — Stan Prokopenko | [Shading Light and Form — Basics](https://www.proko.com/course-lesson/shading-light-and-form-basics) | Işık yönü, ışık/gölge aileleri ve formun dönmesini basit hacimler üzerinde gösterir. | Değer ve Işık / lesson-02 |
+| Proko — Stan Prokopenko | [Elements of Light and Shadow](https://www.proko.com/course-lesson/elements-of-light-and-shadow) | Form gölgesi, çekirdek gölge, yansıyan ışık ve düşen gölgeyi ayrı işlevlerle gösterir. | Değer ve Işık / lesson-03 |
+| Proko — Stan Prokopenko | [How to Draw Gesture](https://www.proko.com/course-lesson/how-to-draw-gesture/) | Kontur kopyalamak yerine hareket, akış ve eylem fikrini gösterir. | Jest, Denge ve Hareket / lesson-01 |
+| Proko — Stan Prokopenko | [How to Draw Balanced Poses](https://www.proko.com/course-lesson/how-to-draw-balanced-poses/) | Ağırlık merkezi, destek ayağı ve karşı dengeyi poz üzerinde gösterir. | Jest, Denge ve Hareket / lesson-02 |
+| Proko — Stan Prokopenko | [How to Simplify the Motion of the Torso — The Bean](https://www.proko.com/course-lesson/how-to-simplify-the-motion-of-the-torso-the-bean) | Göğüs kafesi ile pelvis arasındaki bükülme, dönüş ve sıkışmayı basit kütleyle gösterir. | Jest, Denge ve Hareket / lesson-03 |
+| Proko — Stan Prokopenko | [Landmarks of the Human Body](https://www.proko.com/course-lesson/landmarks-of-the-human-body/) | Yüzeyde gerçekten görülebilen kemik işaretlerinin figür konumlandırmasına nasıl yardım ettiğini gösterir. | Yapısal Figür / lesson-01 |
+| Proko — Stan Prokopenko | [How to Draw Structure in the Body — Robo Bean](https://www.proko.com/course-lesson/how-to-draw-structure-in-the-body-robo-bean) | Göğüs kafesi ve pelvis kütlelerini düzlemli hacimler olarak bağlamayı gösterir. | Yapısal Figür / lesson-03 |
+| Proko — Stan Prokopenko | [Mannequinization — Structure of the Human Body](https://www.proko.com/course-lesson/mannequinization-structure-of-the-human-body/) | Jesti üç boyutlu kütle, eklem ve uzuv formlarıyla bütün figüre dönüştürür. | Yapısal Figür / lesson-06 |
+| Art Prof | [Guide to Thumbnail Sketches](https://artprof.org/learn/tutorials-media/drawing/thumbnail-sketches/) | Kompozisyon seçeneklerini küçük ve düşük ayrıntılı taslaklarla karşılaştırmayı gösterir. | Bütünleştirme ve Kişisel Dil / lesson-02 |
+| Proko — Stan Prokopenko | [Drawing from Imagination — Tips on Improving Visual Memory](https://www.proko.com/lesson/drawing-from-imagination-tips-on-improving-visual-memory/) | Gözlem, kısa hafıza çizimi, kontrol ve dönüşüm arasındaki farkı gösterir. | Bütünleştirme ve Kişisel Dil / lesson-03 |
+
+Dış kaynağın kendi süre, tekrar, ücretli ödev veya kurs sırası Drawing Atelier'e otomatik olarak taşınmaz. Video açılamasa da her ders yazılı olarak kendi başına tamamdır.

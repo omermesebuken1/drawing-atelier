@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "unit-02",
+  "slug": "shape-negative-space",
+  "title": "Şekil, Negatif Alan ve Yerleşim",
+  "subtitle": "Nesneyi değil, alanların düzenini görmek",
+  "locale": "tr",
+  "lesson_order": [
+    "lesson-01",
+    "lesson-02",
+    "lesson-03",
+    "lesson-04",
+    "lesson-05"
+  ],
+  "paths": {
+    "overview": "UNIT.md",
+    "videos": "VIDEOS.md",
+    "practice_bank": "PRACTICE_BANK.md",
+    "synthesis": "UNIT_SYNTHESIS.md"
+  }
+}

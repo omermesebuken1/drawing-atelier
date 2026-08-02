@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "locale": "tr",
+  "status": "new",
+  "active_unit_id": "unit-01",
+  "active_lesson_id": "lesson-01",
+  "active_assignment_id": null,
+  "next_practice_number": 1,
+  "totals": {
+    "practices": 0,
+    "drawing_days": 0
+  },
+  "last_log": null
+}
+

@@ -1,0 +1,23 @@
+{
+  "date": "YYYY-MM-DD",
+  "work_type": "lesson_exercise",
+  "unit_id": "unit-01",
+  "lesson_id": "lesson-01",
+  "source_images": [
+    "/absolute/path/to/original-drawing.jpg"
+  ],
+  "assignment_path": "assignments/practice-001.md",
+  "observations": [
+    "Yalnız doğrudan görülebilen bulguları yaz."
+  ],
+  "working_elements": [
+    "Öğretilmiş kavrama bağlı en fazla iki çalışan unsur."
+  ],
+  "primary_gap": null,
+  "secondary_point": null,
+  "reteaching": null,
+  "next_step": "Aktif ders içinde kanıta dayalı sonraki adım.",
+  "next_lesson_id": "lesson-01",
+  "skill_update": null
+}
+

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "unit-07",
+  "slug": "structural-figure",
+  "title": "Yapısal Figür",
+  "subtitle": "Jesti hacimli ve bağlantılı bir bedene dönüştürmek",
+  "locale": "tr",
+  "lesson_order": [
+    "lesson-01",
+    "lesson-02",
+    "lesson-03",
+    "lesson-04",
+    "lesson-05",
+    "lesson-06"
+  ],
+  "paths": {
+    "overview": "UNIT.md",
+    "videos": "VIDEOS.md",
+    "practice_bank": "PRACTICE_BANK.md",
+    "synthesis": "UNIT_SYNTHESIS.md"
+  }
+}

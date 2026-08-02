@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "scale": [
+    "not_observed",
+    "recognition",
+    "guided",
+    "independent",
+    "transfer"
+  ],
+  "axes": {
+    "edges_contour": { "status": "not_observed", "evidence": [] },
+    "shape_negative_space": { "status": "not_observed", "evidence": [] },
+    "proportion_angle": { "status": "not_observed", "evidence": [] },
+    "form_depth": { "status": "not_observed", "evidence": [] },
+    "value_light": { "status": "not_observed", "evidence": [] },
+    "gesture_balance": { "status": "not_observed", "evidence": [] },
+    "structural_figure": { "status": "not_observed", "evidence": [] },
+    "integration_personal_language": { "status": "not_observed", "evidence": [] }
+  }
+}
+

@@ -1,0 +1,12 @@
+.DS_Store
+node_modules/
+web/node_modules/
+web/dist/
+.vite/
+tmp/
+learner/
+*.log
+.env
+.env.*
+!.env.example
+

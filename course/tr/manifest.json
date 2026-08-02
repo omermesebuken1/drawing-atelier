@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "course_id": "drawing-atelier",
+  "title": "Drawing Atelier",
+  "locale": "tr",
+  "version": "1.0.0",
+  "unit_order": [
+    "unit-01",
+    "unit-02",
+    "unit-03",
+    "unit-04",
+    "unit-05",
+    "unit-06",
+    "unit-07",
+    "unit-08"
+  ],
+  "units": [
+    {
+      "id": "unit-01",
+      "slug": "edges-contour",
+      "title": "Kenarlar ve Kontur",
+      "subtitle": "Görülen sınırı sembolden ayırmak",
+      "path": "units/unit-01-edges-contour/unit.json"
+    },
+    {
+      "id": "unit-02",
+      "slug": "shape-negative-space",
+      "title": "Şekil, Negatif Alan ve Yerleşim",
+      "subtitle": "Nesneyi değil, alanların düzenini görmek",
+      "path": "units/unit-02-shape-negative-space/unit.json"
+    },
+    {
+      "id": "unit-03",
+      "slug": "proportion-angle",
+      "title": "Oran, Açı ve İlişkiler",
+      "subtitle": "Ölçüyü kopyalamak değil ilişkileri karşılaştırmak",
+      "path": "units/unit-03-proportion-angle/unit.json"
+    },
+    {
+      "id": "unit-04",
+      "slug": "form-depth",
+      "title": "Form, Hacim ve Derinlik",
+      "subtitle": "Düz şekilden uzaydaki yapıya geçmek",
+      "path": "units/unit-04-form-depth/unit.json"
+    },
+    {
+      "id": "unit-05",
+      "slug": "value-light",
+      "title": "Değer ve Işık",
+      "subtitle": "Işığı ayrı lekeler değil, düzenli bir sistem olarak görmek",
+      "path": "units/unit-05-value-light/unit.json"
+    },
+    {
+      "id": "unit-06",
+      "slug": "gesture-balance",
+      "title": "Jest, Denge ve Hareket",
+      "subtitle": "Figürün ne yaptığını ayrıntıdan önce görmek",
+      "path": "units/unit-06-gesture-balance/unit.json"
+    },
+    {
+      "id": "unit-07",
+      "slug": "structural-figure",
+      "title": "Yapısal Figür",
+      "subtitle": "Jesti hacimli ve bağlantılı bir bedene dönüştürmek",
+      "path": "units/unit-07-structural-figure/unit.json"
+    },
+    {
+      "id": "unit-08",
+      "slug": "integration-personal-language",
+      "title": "Bütünleştirme ve Kişisel Dil",
+      "subtitle": "Teknikleri bir niyet için seçmek",
+      "path": "units/unit-08-integration-personal-language/unit.json"
+    }
+  ]
+}

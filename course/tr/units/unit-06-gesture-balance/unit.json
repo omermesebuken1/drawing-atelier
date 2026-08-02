@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "unit-06",
+  "slug": "gesture-balance",
+  "title": "Jest, Denge ve Hareket",
+  "subtitle": "Figürün ne yaptığını ayrıntıdan önce görmek",
+  "locale": "tr",
+  "lesson_order": [
+    "lesson-01",
+    "lesson-02",
+    "lesson-03",
+    "lesson-04",
+    "lesson-05"
+  ],
+  "paths": {
+    "overview": "UNIT.md",
+    "videos": "VIDEOS.md",
+    "practice_bank": "PRACTICE_BANK.md",
+    "synthesis": "UNIT_SYNTHESIS.md"
+  }
+}

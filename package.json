@@ -1,0 +1,21 @@
+{
+  "name": "drawing-atelier",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "init:learner": "node scripts/init-learner.mjs",
+    "validate": "node scripts/validate.mjs && node scripts/validate-agent.mjs",
+    "validate:privacy": "node scripts/privacy-check.mjs",
+    "validate:links": "node scripts/check-links.mjs",
+    "dev:local": "npm --prefix web run dev:local",
+    "dev:public": "npm --prefix web run dev:public",
+    "build:local": "npm --prefix web run build:local",
+    "build:public": "npm --prefix web run build:public",
+    "preview": "npm --prefix web run preview",
+    "install:web": "npm --prefix web install"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
