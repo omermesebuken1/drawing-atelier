@@ -30,7 +30,20 @@ Göz hizası hangi yüzlerin görüldüğünü etkiler. Kutunun üstünü görü
 
 ## Gösterim desteği
 
-Bu ders için yeni video zorunlu değildir. Yazılı karar sırası ve öğretmen gösterimi, video açılmasa da dersi tamamlamaya yeterlidir.
+Bu dersin aşağıdaki özgün levhası, kenar aileleri ile göz hizasının görünen düzlemleri nasıl değiştirdiğini gösterir. Ayrı video zorunlu değildir.
+
+## Görsel gösterim
+
+![Üç kutu kenarı ailesi, göz hizasının altında üst yüzü görünen kutu, göz hizasının üstünde alt yüzü görünen kutu ve bağlı kutu hacimleri](../../../assets/visual-guides/unit-04-lesson-03.webp)
+
+Levhanın dört bölümü şu ayrımları görünür kılar:
+
+1. Kutunun üç kenar ailesi birbirinden bağımsız çizgiler değil, üç ortak uzay yönüdür.
+2. Göz hizasının altındaki kutuda üst düzlem görünür.
+3. Göz hizasının üstündeki kutuda alt düzlem görünür.
+4. Bağlı kutular farklı büyüklükte olsa da aynı yön ailelerini paylaşır; soluk çizgiler yalnız draw-through kontrolüdür.
+
+Kendine sor: Aynı ailedeki kenarları uzatsaydın ortak bir yaklaşma davranışı gösterirler miydi?
 
 ## Yönlendirilmiş alıştırma
 

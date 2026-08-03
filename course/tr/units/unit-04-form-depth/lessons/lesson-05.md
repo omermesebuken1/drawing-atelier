@@ -30,7 +30,21 @@ Her ayrıntıyı forma çevirmek gerekmez. Yapısal olarak yön, bağlantı veya
 
 ## Gösterim desteği
 
-Bu ders için yeni video zorunlu değildir. Yazılı karar sırası ve öğretmen gösterimi, video açılmasa da dersi tamamlamaya yeterlidir.
+Bu dersin aşağıdaki özgün levhası, gözlenen karmaşık bir nesnede ayrıntıdan önce yapı kararlarının nasıl sıralandığını gösterir. Ayrı video zorunlu değildir.
+
+## Görsel gösterim
+
+![Aynı el matkabının gözlenen kontur, büyük kütle ve eksen, ikincil hacimler, bağlantı kontrolleri ve seçilmiş son kontur aşamaları](../../../assets/visual-guides/unit-04-lesson-05.webp)
+
+Levha soldan sağa bağımsız uygulamanın sırasını gösterir:
+
+1. Gözlenen dış sınır nesnenin genel zarfını verir.
+2. En büyük kütle ve ana eksen yönü sabitler.
+3. Ağız, sap ve batarya gibi yalnız yapısal parçalar eklenir.
+4. Bağlantılar ve elips/kutu aileleri hafif çizgilerle doğrulanır.
+5. Son kontur, kurulmuş yapının üzerine seçilerek gelir.
+
+Kendine sor: Son ayrıntılardan biri kaldırılsa nesnenin yönü veya bağlantısı değişir miydi? Değişmiyorsa o ayrıntı bu ders için zorunlu değildir.
 
 ## Yönlendirilmiş alıştırma
 

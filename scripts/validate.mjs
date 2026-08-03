@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { validateLearnerWorkspace } from "./lib/learner-validation.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const courseRoot = path.join(root, "course", "tr");
@@ -29,6 +30,7 @@ if (manifest.units?.length !== 8 || manifest.unit_order?.length !== 8) errors.pu
 
 const seenUnitIds = new Set();
 const seenLessonIds = new Set();
+const visualGuideUnits = new Set(["unit-04", "unit-07"]);
 for (const unitRef of manifest.units ?? []) {
   if (seenUnitIds.has(unitRef.id)) errors.push(`Tekrarlanan ünite kimliği: ${unitRef.id}`);
   seenUnitIds.add(unitRef.id);
@@ -51,6 +53,10 @@ for (const unitRef of manifest.units ?? []) {
     if ((text.match(/\*\*Tek öğrenme hedefi:\*\*/g) ?? []).length !== 1) errors.push(`${stable}: tam bir tek öğrenme hedefi olmalı.`);
     if (/\b\d+\s*(dakika|dk\.?|saat)\b/iu.test(text)) errors.push(`${stable}: süre kotası içeren ifade bulundu.`);
     if (/ilk çizim\s*(yanlış|hatalı)|zorunlu ikinci (çizim|deneme)/iu.test(text)) errors.push(`${stable}: zorunlu hata/tekrar varsayımı bulundu.`);
+    if (visualGuideUnits.has(unit.id)) {
+      const expectedAsset = `../../../assets/visual-guides/${unit.id}-${lessonId}.webp`;
+      if (!text.includes(expectedAsset)) errors.push(`${stable}: özgün görsel gösterim eksik (${expectedAsset}).`);
+    }
   }
   const videos = fs.readFileSync(path.join(dir,"VIDEOS.md"),"utf8");
   for (const match of videos.matchAll(/^##\s+U\d+\.L\d+/gm)) {
@@ -61,12 +67,17 @@ for (const unitRef of manifest.units ?? []) {
   }
 }
 
-const learnerTemplate = readJson(path.join(root,"learner-template","state","current.json"));
-if (learnerTemplate) {
-  if (!seenUnitIds.has(learnerTemplate.active_unit_id)) errors.push("learner-template active_unit_id manifest içinde değil.");
-  const currentUnit = manifest.units.find((u)=>u.id===learnerTemplate.active_unit_id);
-  const unit = currentUnit ? readJson(path.join(courseRoot,currentUnit.path)) : null;
-  if (unit && !unit.lesson_order.includes(learnerTemplate.active_lesson_id)) errors.push("learner-template active_lesson_id aktif ünitede değil.");
+const assetManifest = readJson(path.join(courseRoot, "assets", "manifest.json"));
+for (const asset of assetManifest?.assets ?? []) {
+  const file = path.join(courseRoot, "assets", asset.path);
+  if (!fs.existsSync(file)) errors.push(`Asset manifest dosyası bulunamadı: ${asset.path}`);
+  if (!/^unit-\d{2}\/lesson-\d{2}$/.test(asset.lesson ?? "")) errors.push(`Asset ders eşlemesi geçersiz: ${asset.lesson}`);
+}
+
+for (const learnerDirectory of ["learner-template", "learner"]) {
+  const learnerRoot = path.join(root, learnerDirectory);
+  if (!fs.existsSync(learnerRoot)) continue;
+  for (const error of validateLearnerWorkspace(learnerRoot, courseRoot)) errors.push(`${learnerDirectory}: ${error}`);
 }
 
 if (errors.length) {

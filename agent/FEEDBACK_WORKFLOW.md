@@ -24,6 +24,8 @@ Practice numarasını `learner/state/current.json` içindeki `next_practice_numb
 6. `CURRENT.md` dosyasını kısa insan/ajan devri olarak yenile.
 7. `node scripts/validate.mjs` çalıştır; hata varsa ilerlemeyi tamamlanmış sayma.
 
-Bu adımları tek ve doğrulanabilir işlemle uygulamak için `learner/templates/review-payload.example.json` şemasında özel bir payload hazırla ve `node scripts/record-review.mjs --payload <dosya>` çalıştır. Önce `--dry-run` ile hedef log, practice numarası ve görsel sayısını kontrol edebilirsin.
+Bu adımları tek ve doğrulanabilir işlemle uygulamak için `learner/templates/review-payload.example.json` şemasında özel bir payload hazırla ve `node scripts/record-review.mjs --payload <dosya>` çalıştır. Önce `--dry-run` ile hedef log, practice numarası, sonraki ders kimliği ve görsel sayısını kontrol et.
+
+Kayıt aracı manifest ve durum şemasını doğrular, eşzamanlı yazmayı kilitler, özgün görsellerin SHA-256 özetini loga ekler ve işlem öncesi durumu `learner/backups/` altında saklar. İşlem ortada başarısız olursa durum dosyaları geri yüklenir; `.transactions/` altında inceleme kaydı bırakılır. Şüpheli durumda yeni kayıt yazmadan önce `npm run doctor` çalıştır.
 
 Öğrenci süreyi kendiliğinden söylerse yalnız log içinde ham deneyim notu olarak korunabilir; beceri veya ilerleme kararına bağlanmaz.

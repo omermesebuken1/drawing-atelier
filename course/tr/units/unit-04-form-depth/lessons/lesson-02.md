@@ -42,6 +42,19 @@ Dil notu: İngilizce; ders notları bulunur.
 
 Kapsam sınırı: Mükemmel elips performansı bu dersin başarı ölçütü değildir.
 
+## Görsel gösterim
+
+![Silindir ekseni, aynı eksene oturan uç elipsleri, yüzeyi saran çapraz konturlar ve farklı yönlerde tutarlı silindirler](../../../assets/visual-guides/unit-04-lesson-02.webp)
+
+Levhanın karar sırası şöyledir:
+
+1. Önce iki uç merkezini bağlayan ana eksen kurulur.
+2. Her uç elipsinin küçük ekseni bu yönle ilişkilendirilir.
+3. Yan çizgiler elipslere teğet bağlanır; sivri badem köşeleri oluşturulmaz.
+4. Aradaki kesitler yüzeyde döner ve aynı hacme ait kalır.
+
+Kendine sor: Elipsler kaldırıldığında eksen hâlâ tek bir silindirin yönünü açıklıyor mu?
+
 ## Yönlendirilmiş alıştırma
 
 1. Bardak, rulo, kutu içindeki şişe veya boru seç.

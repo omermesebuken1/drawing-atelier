@@ -30,7 +30,20 @@ Kısalmada eklem merkezleri birbirine yaklaşır, kesitler daha görünür olabi
 
 ## Gösterim desteği
 
-Bu ders için yeni video zorunlu değildir. Yazılı karar sırası ve öğretmen gösterimi, video açılmasa da dersi tamamlamaya yeterlidir.
+Bu dersin aşağıdaki özgün levhası, düz, bükülü ve kısalan uzuvlarda eklem–eksen–kesit sırasını gösterir. Ayrı video zorunlu değildir.
+
+## Görsel gösterim
+
+![Düz kol, bükülü kol, öne kısalan bacak ve güçlü kısalmalı kolda eklem merkezleri, eksenler, kesitler ve örtüşmeler](../../../assets/visual-guides/unit-07-lesson-04.webp)
+
+Levhadaki dört örnek aynı yapısal kontrolü farklı yönlerde uygular:
+
+1. Düz uzuvda eklem merkezleri ve daralan hacimler kolayca karşılaştırılır.
+2. Bükülmede iki bölüm dirsek çevresinde yön değiştirir; tek boru gibi devam etmez.
+3. Öne gelen bacakta yakın eklem büyür, kesit görünür ve parçalar örtüşür.
+4. Güçlü kısalmada draw-through yapıyı doğrular; koyu kontur yalnız görünen yüzeyi seçer.
+
+Kendine sor: Kısalmayı yalnız uzunluğu azaltarak mı, yoksa örtüşme ve kesit yönüyle mi gösterdin?
 
 ## Yönlendirilmiş alıştırma
 

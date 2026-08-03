@@ -27,6 +27,7 @@ jobs:
       - run: npm --prefix web ci
       - run: npm run validate
       - run: npm run validate:privacy
+      - run: npm test
       - run: npm run build:public
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5

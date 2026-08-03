@@ -18,5 +18,4 @@ const requirements=[
 ];
 const missing=requirements.filter(([,pattern])=>!pattern.test(corpus)).map(([name])=>name);
 if(missing.length){console.error(`Ajan sözleşmesi eksik:\n- ${missing.join("\n- ")}`);process.exit(1);}
-console.log(`Ajan sözleşmesi başarılı: ${requirements.length} değişmez davranış ve 8 kabul senaryosu.`);
-
+console.log(`Ajan sözleşmesi başarılı: ${requirements.length} yönerge iddiası doğrulandı; 8 kabul senaryosu davranış belgesi olarak mevcut (model yürütme testi değildir).`);

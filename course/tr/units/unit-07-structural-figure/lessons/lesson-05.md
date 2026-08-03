@@ -30,7 +30,21 @@ Köprücük kemiği, sternum çukuru, dirsek ucu, diz kapağı, ayak bileği ç�
 
 ## Gösterim desteği
 
-Bu ders için yeni video zorunlu değildir. Yazılı karar sırası ve öğretmen gösterimi, video açılmasa da dersi tamamlamaya yeterlidir.
+Bu dersin aşağıdaki özgün levhası, görünür işaretlerin ancak bir eksen, oran veya eklem kararını doğruladığında seçildiğini gösterir. Ayrı video zorunlu değildir.
+
+## Görsel gösterim
+
+![Torso, bükülü kol ve ayakta bacak üzerinde yalnız görünür köprücük, sternum, dirsek, bilek, diz ve ayak bileği işaretlerinin seçici gösterimi](../../../assets/visual-guides/unit-07-lesson-05.webp)
+
+Levha üç bölgede az sayıda çıpa seçer:
+
+1. Torso görünümünde köprücük hattı ve sternum çukuru omuz yönü ile merkez hattını doğrular.
+2. Bükülü kolda dirsek ve bilek işaretleri iki uzuv bölümünün bağlantısını açıklar.
+3. Bacakta diz kapağı ve ayak bileği çıkıntıları bacak ekseni ile eklem yönünü kontrol eder.
+
+Mercan işaretler dekorasyon değildir. Görünmeyen veya yapısal karar taşımayan çıkıntı eklenmez.
+
+Kendine sor: Her işaret için “hangi yönü, oranı veya bağlantıyı doğruluyor?” sorusuna cevap verebiliyor musun?
 
 ## Yönlendirilmiş alıştırma
 

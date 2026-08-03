@@ -30,7 +30,20 @@ Uzuv çizgileri kemik şeması olmak zorunda değildir; omuz–dirsek–bilek ve
 
 ## Gösterim desteği
 
-Bu ders için yeni video zorunlu değildir. Yazılı karar sırası ve öğretmen gösterimi, video açılmasa da dersi tamamlamaya yeterlidir.
+Bu dersin aşağıdaki özgün levhası, jestin bağlantılı bir mannikine dönüşürken nasıl korunacağını gösterir. Ayrı video zorunlu değildir.
+
+## Görsel gösterim
+
+![Aynı dengeli pozun jest, baş-göğüs-pelvis kütleleri, eklem merkezleri ve tamamlanmış mannikin aşamaları](../../../assets/visual-guides/unit-07-lesson-02.webp)
+
+Levha soldan sağa tek bir yapıyı büyütür:
+
+1. Jest ve zemin ilişkisi eylemi taşır.
+2. Baş, göğüs kafesi ve pelvis bu hattın üzerine hacim olarak yerleşir.
+3. Mavi eklem merkezleri iki uzvu gerçekten birbirine bağlar.
+4. Son mannikin ayrıntı eklemeden hareketli ve dengeli kalır.
+
+Kendine sor: Kütleleri ve eklemleri kaldırdığında ilk jestle aynı eylem hâlâ görülebiliyor mu?
 
 ## Yönlendirilmiş alıştırma
 
@@ -38,7 +51,7 @@ Bu ders için yeni video zorunlu değildir. Yazılı karar sırası ve öğretme
 2. Her pozda jest ve üç ana kütleyi kur.
 3. Eklem merkezlerini noktalarla yerleştir.
 4. Uzuv yönlerini basit bağlantılarla ekle.
-5. Bir pozu farklı bakış açısından zihinsel küçük varyasyonla yeniden kur.
+5. Her mannikinde omuz ve kalça bağlantılarının ilk jest ve destek ilişkisini koruduğunu kontrol et.
 
 ## Bitiş koşulu
 

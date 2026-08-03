@@ -30,7 +30,20 @@ Yapı çiziminde hacimlerin yalnız dış konturları değil, birbirine nasıl g
 
 ## Gösterim desteği
 
-Bu ders için yeni video zorunlu değildir. Yazılı karar sırası ve öğretmen gösterimi, video açılmasa da dersi tamamlamaya yeterlidir.
+Bu dersin aşağıdaki özgün levhası, iki hacmin yalnız değmek yerine ortak bir kesitle nasıl bağlandığını gösterir. Ayrı video zorunlu değildir.
+
+## Görsel gösterim
+
+![Bir kupanın gövde ve kulp hacimleri, bağlantı kesitleri, soluk draw-through ve seçilmiş görünür örtüşme kenarları](../../../assets/visual-guides/unit-04-lesson-04.webp)
+
+Levha soldan sağa bağlantıyı kurar:
+
+1. Kupa gövdesi ve kulp önce ayrı hacimler olarak düşünülür.
+2. Kulp ekseni ile iki bağlantı kesiti gövdeye oturtulur.
+3. Soluk draw-through, kulbun gövde içine devam ettiğini doğrular.
+4. Son çizimde yalnız görünen kontur ve bağlantıyı açıklayan örtüşme kenarları seçilir.
+
+Kendine sor: Kulp yalnız dış kontura yapışıyor mu, yoksa gövdenin hacmine gerçekten giriyor mu?
 
 ## Yönlendirilmiş alıştırma
 

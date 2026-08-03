@@ -42,6 +42,19 @@ Dil notu: İngilizce; ders notları bulunur.
 
 Kapsam sınırı: Kas ezberi ve bütün anatomi ayrıntısı v1 hedefi değildir.
 
+## Görsel gösterim
+
+![Aynı ayakta figürün jest ve zarf, baş birimi karşılaştırması, büyük yatay işaretler ve birleşik oran iskelesi aşamaları](../../../assets/visual-guides/unit-07-lesson-01.webp)
+
+Levha ideal bir şablonu kopyalamak yerine aynı referansı tekrar ölçer:
+
+1. Jest ve dış zarf pozun genel yönünü korur.
+2. Baş yüksekliği yalnız ortak karşılaştırma birimidir.
+3. Omuz, göğüs kafesi altı, pelvis, diz ve ayak hizaları referanstan bulunur.
+4. Oran iskelesi jestle birleşir; beden ezberlenmiş bir yüksekliğe zorlanmaz.
+
+Kendine sor: Yatay işaretlerden biri değişirse bu karar referanstan mı geliyor, yoksa ideal oran ezberinden mi?
+
 ## Yönlendirilmiş alıştırma
 
 1. Tam vücut bir ayakta ve bir oturan poz seç.

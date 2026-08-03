@@ -42,6 +42,19 @@ Dil notu: İngilizce; ders notları bulunur.
 
 Kapsam sınırı: Videodaki proje kotaları kursa taşınmaz.
 
+## Görsel gösterim
+
+![Aynı fön makinesinin siluet, temel hacimler, eksen ve çapraz konturlar, seçilmiş son kontur aşamaları](../../../assets/visual-guides/unit-04-lesson-01.webp)
+
+Levha soldan sağa tek bir nesnenin dört okumasını gösterir:
+
+1. **Siluet:** Yalnız dış sınır görülür; henüz derinlik kararı yoktur.
+2. **Hacimler:** Gövde, ağız ve sap ayrı katılara çevrilir.
+3. **Yön:** Mavi eksenler ve çapraz konturlar her parçanın uzaydaki dönüşünü açıklar.
+4. **Seçim:** Koyu son kontur hafif yapının üzerine oturur; yapı silinmiş gibi düşünülmez.
+
+Kendine sor: Son aşamadaki her yön değişikliğinin önceki hacimlerde bir nedeni var mı?
+
 ## Yönlendirilmiş alıştırma
 
 1. Şişe, fön makinesi, suluk veya basit oyuncak seç.

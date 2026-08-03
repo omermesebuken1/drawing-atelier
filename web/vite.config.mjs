@@ -6,6 +6,8 @@ import react from "@vitejs/plugin-react";
 
 const webRoot=path.dirname(fileURLToPath(import.meta.url));
 const projectRoot=path.resolve(webRoot,"..");
+const courseRoot=path.join(projectRoot,"course","tr");
+const assetRoot=path.join(courseRoot,"assets");
 const virtualId="virtual:atelier-data";
 const resolvedId=`\0${virtualId}`;
 const read=(file)=>fs.existsSync(file)?fs.readFileSync(file,"utf8"):"";
@@ -20,7 +22,6 @@ function collectLogs(root){
 }
 
 function buildData(mode){
-  const courseRoot=path.join(projectRoot,"course","tr");
   const manifest=json(path.join(courseRoot,"manifest.json"));
   const units=manifest.units.map(ref=>{
     const unitFile=path.join(courseRoot,ref.path);
@@ -51,6 +52,16 @@ function atelierDataPlugin(mode){
     name:"atelier-data",
     resolveId(id){if(id===virtualId)return resolvedId;},
     load(id){if(id===resolvedId)return`export default ${JSON.stringify(buildData(mode))};`;},
+    generateBundle(){
+      const manifestFile=path.join(assetRoot,"manifest.json");
+      if(!fs.existsSync(manifestFile))return;
+      const manifest=json(manifestFile);
+      for(const asset of manifest.assets??[]){
+        const source=path.resolve(assetRoot,asset.path);
+        if(!source.startsWith(`${assetRoot}${path.sep}`)||!fs.existsSync(source))throw new Error(`Geçersiz course asset: ${asset.path}`);
+        this.emitFile({type:"asset",fileName:`course-assets/${asset.path.split(path.sep).join("/")}`,source:fs.readFileSync(source)});
+      }
+    },
     configureServer(server){
       const watch=[path.join(projectRoot,"course")];
       if(mode==="local")watch.push(path.join(projectRoot,"learner"));
@@ -60,15 +71,27 @@ function atelierDataPlugin(mode){
         const mod=server.moduleGraph.getModuleById(resolvedId);
         if(mod){server.moduleGraph.invalidateModule(mod);server.ws.send({type:"full-reload"});}
       });
+      server.middlewares.use((request,response,next)=>{
+        const raw=request.url?.split("?")[0]??"";
+        const prefixes=["/course-assets/","/drawing-atelier/course-assets/"];
+        const prefix=prefixes.find(value=>raw.startsWith(value));
+        if(!prefix)return next();
+        const relative=decodeURIComponent(raw.slice(prefix.length));
+        const source=path.resolve(assetRoot,relative);
+        if(!source.startsWith(`${assetRoot}${path.sep}`)||!fs.existsSync(source)||!fs.statSync(source).isFile())return next();
+        response.setHeader("Content-Type",path.extname(source)===".webp"?"image/webp":"application/octet-stream");
+        fs.createReadStream(source).pipe(response);
+      });
     }
   };
 }
 
 export default defineConfig(({mode})=>{
   const dataMode=mode==="learner"?"local":"public";
+  const outDir=mode==="learner"?path.join(projectRoot,"learner",".cache","web"):"dist";
   return {
   plugins:[react(),atelierDataPlugin(dataMode)],
   base:mode==="public"?"/drawing-atelier/":"/",
-  build:{outDir:"dist",emptyOutDir:true,rollupOptions:{output:{manualChunks:{react:["react","react-dom"],markdown:["react-markdown","remark-gfm"]}}}},
-  server:{fs:{allow:[projectRoot]}}
-};});
+  build:{outDir,emptyOutDir:true,rollupOptions:{output:{manualChunks:{react:["react","react-dom"],markdown:["react-markdown","remark-gfm"]}}}},
+  server:{fs:{allow:[webRoot]}}
+  };});

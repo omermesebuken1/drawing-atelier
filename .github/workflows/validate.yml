@@ -10,7 +10,11 @@ permissions:
 
 jobs:
   validate:
-    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -21,4 +25,9 @@ jobs:
       - run: npm --prefix web ci
       - run: npm run validate
       - run: npm run validate:privacy
+      - run: npm test
       - run: npm run build:public
+      - run: npm run build:local
+      - run: npm run doctor
+      - name: Verify private local build boundary
+        run: node -e "const fs=require('fs'); if(!fs.existsSync('learner/.cache/web/index.html')) process.exit(1);"

@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "license": "CC-BY-SA-4.0",
+  "author": "omermesebuken1",
+  "assets": [
+    {
+      "path": "visual-guides/unit-04-lesson-01.webp",
+      "lesson": "unit-04/lesson-01",
+      "sha256": "9de6f35ecc9cd529b837daa9c7bbacdb67b778133eaf6da62cc220ed54274a3f"
+    },
+    {
+      "path": "visual-guides/unit-04-lesson-02.webp",
+      "lesson": "unit-04/lesson-02",
+      "sha256": "14f15402e76f37b6aecd441b2bea031f8f9b513b10bf70f8941474079ea9dd56"
+    },
+    {
+      "path": "visual-guides/unit-04-lesson-03.webp",
+      "lesson": "unit-04/lesson-03",
+      "sha256": "2bb2c473aa4e9896d6d98197fde22dfaeb0af6947f7d3ce6a1c061e44fd436d5"
+    },
+    {
+      "path": "visual-guides/unit-04-lesson-04.webp",
+      "lesson": "unit-04/lesson-04",
+      "sha256": "97c322f4c6a412214755f371cadff191c8e87fdd6bc5b7f8301f8d28cacd4f21"
+    },
+    {
+      "path": "visual-guides/unit-04-lesson-05.webp",
+      "lesson": "unit-04/lesson-05",
+      "sha256": "d479a7072c5868666bc2a8a30dc5fd5d0c59ea97badc84ae008027d795ee2aa1"
+    },
+    {
+      "path": "visual-guides/unit-07-lesson-01.webp",
+      "lesson": "unit-07/lesson-01",
+      "sha256": "cd4e9117e03e7eecb8d47b645b3b0b407fa86613e577fe01bc0f02d56b63e805"
+    },
+    {
+      "path": "visual-guides/unit-07-lesson-02.webp",
+      "lesson": "unit-07/lesson-02",
+      "sha256": "f768e63144efc66f98c17f72b5dfd6aa131e76add31d90eeb47e0b8bb342d7eb"
+    },
+    {
+      "path": "visual-guides/unit-07-lesson-03.webp",
+      "lesson": "unit-07/lesson-03",
+      "sha256": "1609df7e6370d80b59842a31e79567161f20908af474f6d27776afd6429af621"
+    },
+    {
+      "path": "visual-guides/unit-07-lesson-04.webp",
+      "lesson": "unit-07/lesson-04",
+      "sha256": "823683331e35dcd9dc5b87cfe58b59f9ca0d3a39fe063150a736af3881742f2c"
+    },
+    {
+      "path": "visual-guides/unit-07-lesson-05.webp",
+      "lesson": "unit-07/lesson-05",
+      "sha256": "4fff3d4e7b7c763b388015b5d3842a5404caf71a0dee515c307f60c738f19965"
+    },
+    {
+      "path": "visual-guides/unit-07-lesson-06.webp",
+      "lesson": "unit-07/lesson-06",
+      "sha256": "49e184a77fd3bc1c3af5d74c7292eed26153ec4e714cd069d905e2428b9b4bb1"
+    }
+  ]
+}

@@ -4,7 +4,9 @@ Drawing Atelier, gözleme dayalı çizimi sekiz ünite halinde öğreten açık 
 
 Kursu yalnız okumak için kurulum gerekmez: **[açık kurs sitesini ziyaret et](https://omermesebuken1.github.io/drawing-atelier/)**.
 
-AI öğretmeni kullanmak için projeyi indirip klasörü Codex veya Claude Desktop/Cowork ile aç. Öğrenci profili, çizimler ve geri bildirimler yalnız bilgisayarındaki Git tarafından yok sayılan `learner/` klasöründe tutulur. API anahtarı, üyelik sistemi, veritabanı veya bulut hesabı gerekmez.
+AI öğretmeni kullanmak için projeyi indirip klasörü Codex veya Claude Desktop/Cowork ile aç. Kalıcı öğrenci profili, çizim kopyaları ve geri bildirimler bilgisayarındaki Git tarafından yok sayılan `learner/` klasöründe tutulur. Ek Drawing Atelier hesabı, API anahtarı veya veritabanı gerekmez; kullandığın Codex ya da Claude hizmetine erişimin olmalıdır. AI ile paylaştığın içerik seçtiğin sağlayıcının veri politikasına tabidir.
+
+Kurulumu görsel adımlarla takip etmek için **[AI öğretmeniyle çalış](https://omermesebuken1.github.io/drawing-atelier/#/ai-tutor)** sayfasını aç.
 
 ## En kısa başlangıç
 
@@ -23,7 +25,7 @@ Alternatif olarak macOS'ta `Drawing Atelier.command`, Windows'ta `Drawing Atelie
 - Görevler süreyle değil, gözlenebilir çizim eylemleriyle tamamlanır.
 - İlk çizimin yanlış olduğu varsayılmaz ve otomatik düzeltme tekrarı üretilmez.
 - AI geri bildirimi en fazla bir ana kavram yanılgısına ve bir ikincil teknik noktaya odaklanır.
-- Öğrenci verisi yereldir; public web sitesi hiçbir profil, çizim veya ilerleme verisi içermez.
+- Kalıcı öğrenci kayıtları yereldir; public web sitesi hiçbir profil, çizim veya ilerleme verisi içermez.
 
 ## Sekiz ünite
 
@@ -39,13 +41,13 @@ Alternatif olarak macOS'ta `Drawing Atelier.command`, Windows'ta `Drawing Atelie
 ## Geliştirici komutları
 
 ```bash
-npm install
+npm --prefix web ci
 npm run validate
 npm run dev:local
 npm run build:public
 ```
 
-`public` build yalnız `course/` içeriğini paketler. `local` mod, varsa Git tarafından yok sayılan `learner/` verisini de okur.
+`public` build yalnız `course/` içeriğini `web/dist/` altına paketler. `local` mod, varsa Git tarafından yok sayılan `learner/` verisini de okur ve özel çıktısını `learner/.cache/web/` altında tutar; kişisel içerik public `web/dist/` içine yazılmaz.
 
 ## Lisans ve bakım
 
@@ -54,4 +56,3 @@ Kod [MIT](LICENSE), özgün kurs metinleri [CC BY-SA 4.0](LICENSE-CONTENT.md) il
 Bu depo sabit ve düşük bakımlı bir eğitim kaynağıdır. Özellik yol haritası veya destek yanıt süresi taahhüdü yoktur; yalnız kritik kurulum, telif ve güvenlik sorunları önceliklidir.
 
 Yazar: [@omermesebuken1](https://github.com/omermesebuken1)
-

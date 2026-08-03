@@ -14,6 +14,8 @@
 
 Codex kökteki `AGENTS.md` ile `.agents/skills/drawing-tutor/SKILL.md` yönergelerini kullanır. İlk çalıştırmada `learner-template/` içinden özel `learner/` klasörü oluşturulur.
 
+Node.js kurulu değilse bu AI öğretmeni için engel değildir: ajan `learner-template/` klasörünü kendi dosya araçlarıyla `learner/` olarak kopyalar. Node.js yalnız isteğe bağlı yerel web arayüzü ve yardımcı doğrulama komutları için gerekir.
+
 ## Claude Desktop / Cowork ile AI öğretmeni
 
 1. İndirilen klasörü Claude Desktop veya Cowork çalışma klasörü olarak bağla.
@@ -35,7 +37,7 @@ AI öğretmeni ile web arayüzü ayrı görevler görür: ajan öğretir ve kay�
 
 `Drawing Atelier.bat` dosyasına çift tıkla.
 
-Başlatıcı Node.js bulamazsa anlaşılır bir hata verir. Codex/Claude kullanıyorsan bunun yerine “Yerel arayüzü başlat” yazman yeterlidir; ajan gerekli komutu çalıştırabilir.
+Başlatıcı Node.js 20 veya üzerini bulamazsa anlaşılır bir hata verir. AI öğretmeni yerel web arayüzü olmadan çalışmaya devam eder; yalnız arayüzü açmak için güncel Node.js gerekir.
 
 ## Gizlilik
 
@@ -44,4 +46,4 @@ Başlatıcı Node.js bulamazsa anlaşılır bir hata verir. Codex/Claude kullan�
 - Kitap PDF'lerini veya özel referanslarını projeye eklemek istersen `learner/library/` altında tut.
 - `course/` ve public site kişisel ilerleme verisi içermez.
 - Çizim geri bildiriminde özgün görsel değiştirilmez; ayrı kopya ancak açık istekle oluşturulur.
-
+- Drawing Atelier’in kendi sunucusu veya telemetrisi yoktur. Bununla birlikte Codex/Claude sohbetine verdiğin metin ve görseller seçtiğin AI sağlayıcısı tarafından işlenir; sağlayıcının gizlilik ve veri kullanımı ayarlarını ayrıca kontrol et.
