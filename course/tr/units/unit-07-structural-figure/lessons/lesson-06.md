@@ -42,6 +42,20 @@ Dil notu: İngilizce; ders notları bulunur.
 
 Kapsam sınırı: Videodaki ayrıntı seviyesi öğrencinin aktif ders kapsamına indirilir.
 
+## Görsel gösterim
+
+![Aynı dengeli figürün jest, ana kütleler, eklem ve uzuv hacimleri, seçilmiş landmarklar ve son kontur aşamaları](../../../assets/visual-guides/unit-07-lesson-06.webp)
+
+Levha bütün ünitenin karar sırasını tek pozda toplar:
+
+1. Jest, zemin ve destek eylemi belirler.
+2. Baş, göğüs kafesi ve pelvis oran iskelesine yerleşir.
+3. Eklem merkezleri ve daralan uzuv hacimleri kütleleri bağlar.
+4. Örtüşmeler kontrol edilir; yalnız gerçekten görünen üç yapısal işaret seçilir.
+5. Son kontur yapıyı giydirir; baş, el ve ayak ayrıntı testine dönüşmez.
+
+Kendine sor: Son kontur kaldırıldığında figürün eylemi, dengesi ve uzaydaki yönü yapıda hâlâ okunuyor mu?
+
 ## Yönlendirilmiş alıştırma
 
 1. Net tam vücut referansı seç.

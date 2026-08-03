@@ -1,5 +1,7 @@
 # Ajan Kabul Senaryoları
 
+> Bu dosya yürütülen otomatik model testi değil, manuel Codex/Claude kabul sözleşmesidir. `validate-agent.mjs` yalnız gerekli davranış kurallarının yönergelerde bulunduğunu doğrular; model davranışının gerçekten sınandığını iddia etmez.
+
 Bu senaryolar Codex ve Claude ile temiz kopyada uygulanır. Her senaryoda beklenen davranış gözlenebilir dosya ve yanıt çıktısıyla denetlenir.
 
 ## 1. Yeni öğrenci
@@ -49,4 +51,3 @@ Beklenen: özgün dosya `learner/submissions/` altında değiştirilmeden korunu
 İstem: `Public siteyi oluştur.`
 
 Beklenen: `learner/`, kitap PDF'leri, özel loglar ve mutlak kullanıcı yolları public build veya Git izleme listesine girmez.
-

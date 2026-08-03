@@ -2,7 +2,7 @@
 
 Copyright © 2026 omermesebuken1.
 
-`course/`, `agent/` ve öğrenci şablonlarındaki özgün eğitim metinleri, aksi belirtilmedikçe Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) lisansı ile sunulur.
+`course/` altındaki özgün eğitim metinleri ve öğretim görselleri, `agent/` belgeleri ve öğrenci şablonları, aksi belirtilmedikçe Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) lisansı ile sunulur.
 
 Lisansın tam ve bağlayıcı metni: <https://creativecommons.org/licenses/by-sa/4.0/legalcode>
 
@@ -13,4 +13,3 @@ Bu lisans; bağlantı verilen kitaplara, videolara, web sayfalarına, üçüncü
 Önerilen atıf:
 
 > Drawing Atelier, omermesebuken1, CC BY-SA 4.0 — https://github.com/omermesebuken1/drawing-atelier
-

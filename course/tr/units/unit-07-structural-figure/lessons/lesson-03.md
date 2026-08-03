@@ -42,6 +42,19 @@ Dil notu: İngilizce; ders notları bulunur.
 
 Kapsam sınırı: Robo Bean tek zorunlu figür stili değildir.
 
+## Görsel gösterim
+
+![Göğüs kafesini yuvarlak kütle, pelvisi kova kütlesi olarak gösteren nötr, dönen, bükülen ve eklemleri bağlanan dört torso yapısı](../../../assets/visual-guides/unit-07-lesson-03.webp)
+
+Levha anatomik kemik ezberi yerine iki basit kütleyi kullanır:
+
+1. Nötr görünümde merkez hatları ön yüzü ve simetriyi açıklar.
+2. Dönüşte yüzeyi saran mavi hatlar ön ve yan düzlemlerin yönünü değiştirir.
+3. Bükülmede mercan renkli esnek bağlantı iki kütleyi koparmadan taşır.
+4. Boyun, omuz ve kalça eklemleri dış kontura yapışmaz; hacimlerin içine oturur.
+
+Kendine sor: Merkez çizgileri kaldırmadan iki kütlenin hangi yöne baktığını söyleyebiliyor musun?
+
 ## Yönlendirilmiş alıştırma
 
 1. Dönen ve bükülen iki torso referansı seç.

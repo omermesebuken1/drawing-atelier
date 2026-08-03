@@ -10,7 +10,6 @@ Yine de küçük, odaklı düzeltmeler değerlidir:
 - açık anlatım hataları;
 - mevcut öğretim modelini bozmayan erişilebilirlik düzeltmeleri.
 
-Katkıdan önce `npm run validate` ve `npm run build:public` çalıştır. Yeni derslerde `agent/TEACHING_PROTOCOL.md` sözleşmesini ve tek ana öğrenme hedefini koru. Süre kotası, seri, puan veya zorunlu hata-düzeltme döngüsü ekleme.
+Katkıdan önce `npm run validate`, `npm run validate:privacy`, `npm test` ve `npm run build:public` çalıştır. Yerel kayıt kodu değiştiyse ayrıca `npm run build:local` ve `npm run doctor` çalıştır. Yeni derslerde `agent/TEACHING_PROTOCOL.md` sözleşmesini ve tek ana öğrenme hedefini koru. Süre kotası, seri, puan veya zorunlu hata-düzeltme döngüsü ekleme.
 
 Üçüncü taraf kitap metnini, video dosyasını, thumbnail'i veya lisansı açık olmayan görselleri ekleme.
-

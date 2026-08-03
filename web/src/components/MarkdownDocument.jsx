@@ -17,6 +17,22 @@ function localHref(href,unitId){
   return href;
 }
 
+function courseAssetSrc(source){
+  const marker="assets/";
+  const index=source.indexOf(marker);
+  if(index<0)return source;
+  return `${import.meta.env.BASE_URL}course-assets/${source.slice(index+marker.length)}`;
+}
+
+function studentFacingMarkdown(markdown){
+  return markdown
+    .replaceAll("**Çalışma türü:** lesson_exercise","**Çalışma türü:** Ders alıştırması")
+    .replaceAll("**Çalışma türü:** reinforcement","**Çalışma türü:** Pekiştirme")
+    .replaceAll("**Çalışma türü:** application","**Çalışma türü:** Uygulama")
+    .replaceAll("**Çalışma türü:** unit_synthesis","**Çalışma türü:** Ünite sentezi")
+    .replaceAll("**Çalışma türü:** play","**Çalışma türü:** Serbest oyun");
+}
+
 export function MarkdownDocument({markdown,unitId}){
   return <div className="markdown"><ReactMarkdown remarkPlugins={[remarkGfm]} components={{
     a:({href="",children})=>{
@@ -24,6 +40,10 @@ export function MarkdownDocument({markdown,unitId}){
       const external=/^https?:\/\//.test(resolved);
       return <a href={resolved} target={external?"_blank":undefined} rel={external?"noreferrer":undefined}>{children}{external&&<span className="external-icon"><ExternalIcon/></span>}</a>;
     },
+    img:({src="",alt=""})=>{
+      const resolved=courseAssetSrc(src);
+      return <a className="lesson-visual-link" href={resolved} target="_blank" rel="noreferrer" aria-label={`${alt} — görseli tam boy aç`}><img className="lesson-visual" src={resolved} alt={alt} loading="lazy" decoding="async"/></a>;
+    },
     table:({children})=><div className="table-scroll"><table>{children}</table></div>
-  }}>{markdown}</ReactMarkdown></div>;
+  }}>{studentFacingMarkdown(markdown)}</ReactMarkdown></div>;
 }

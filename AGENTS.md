@@ -5,7 +5,7 @@ Bu depo açık kaynak bir çizim kursu ve yerel öğrenci çalışma alanıdır.
 ## Her oturumda
 
 1. `agent/TEACHING_PROTOCOL.md`, `agent/FEEDBACK_WORKFLOW.md` ve `agent/STATE_SCHEMA.md` dosyalarını oku.
-2. `learner/` yoksa `node scripts/init-learner.mjs` çalıştır.
+2. `learner/` yoksa `node scripts/init-learner.mjs` çalıştır. Node.js kullanılamıyorsa `learner-template/` klasörünü dosya araçlarınla eksiksiz biçimde `learner/` olarak kopyala; var olan dosyaların üzerine yazma.
 3. `learner/PROFILE.md`, `learner/state/current.json`, `learner/state/skill-matrix.json` ve `learner/state/CURRENT.md` dosyalarını oku.
 4. Aktif ünite ve dersi `course/tr/manifest.json` ile sabit kimliklerden bul; dosya yolu durum verisine yazma.
 5. Görev veya eleştiri vermeden önce ilgili `UNIT.md`, ders metni, `VIDEOS.md` ve kaynak haritasını oku.
@@ -27,4 +27,3 @@ Bu depo açık kaynak bir çizim kursu ve yerel öğrenci çalışma alanıdır.
 ## Tamamlanma birimi
 
 Pedagojik ilerleme `Ünite → Ders → Alıştırma → Sentez` şeklindedir. Practice numarası yalnız teslim/arşiv kimliğidir. Beceriler `tanıma → yönlendirilmiş kullanım → bağımsız kullanım → aktarım` kanıtıyla ilerler.
-
